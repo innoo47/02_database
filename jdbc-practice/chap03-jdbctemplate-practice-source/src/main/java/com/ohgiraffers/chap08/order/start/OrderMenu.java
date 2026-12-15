@@ -1,0 +1,38 @@
+package com.ohgiraffers.chap08.order.start;
+
+/* 주문 하나에 담긴 메뉴 한 줄(tbl_order_menu 한 행) */
+public class OrderMenu {
+
+    private int orderCode;
+    private int menuCode;
+    private int orderAmount;
+
+    public OrderMenu(int menuCode, int orderAmount) {
+        this.menuCode = menuCode;
+        this.orderAmount = orderAmount;
+    }
+
+    public int getOrderCode() {
+        return orderCode;
+    }
+
+    public void setOrderCode(int orderCode) {
+        this.orderCode = orderCode;
+    }
+
+    public int getMenuCode() {
+        return menuCode;
+    }
+
+    public void setMenuCode(int menuCode) {
+        this.menuCode = menuCode;
+    }
+
+    public int getOrderAmount() {
+        return orderAmount;
+    }
+
+    public void setOrderAmount(int orderAmount) {
+        this.orderAmount = orderAmount;
+    }
+}
